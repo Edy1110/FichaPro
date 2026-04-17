@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container"> <div id="login-section" class="card">
+            <div class="logo-container">
+                <img src="/img/log.png" alt="Logo" class="logo">
+            </div>
+            <h2>RESTAURANTE 3 DELICIAS</h2>
+            <p>Credencial acceso empleado</p>
+            <input type="text" id="user-code" placeholder="Código de Usuario">
+            <input type="password" id="user-pass" placeholder="Contraseña">
+            <button id="btn-login-submit">Entrar</button>
+            <p id="login-error" class="error"></p>
+        </div>
+
+        <div id="dashboard-section" class="card" style="display: none;">
+            <div class="header-dash">
+                <h2>Panel de Fichaje</h2>
+                <button id="btn-logout-submit" class="btn-logout">Cerrar Sesión</button>
+            </div>
+            <div class="user-info">
+                <p><strong>Nombre:</strong> <span id="info-nombre"></span></p>
+                <p><strong>Categoría:</strong> <span id="info-cat"></span></p>
+                <p><strong>Fecha:</strong> <span id="info-fecha"></span></p>
+            </div>
+            <div class="clock" id="live-clock">00:00:00</div>
+            <div class="actions">
+                <button id="btn-registrar-entrada" class="btn-check btn-in">Registrar Entrada</button>
+                <button id="btn-registrar-salida" class="btn-check btn-out">Registrar Salida</button>
+            </div>
+            <div class="history">
+                <div class="history-header">
+                    <h3>Registros</h3>
+                    <button id="btn-limpiar-historial">Borrar</button>
+                </div>
+                <ul id="log-list"></ul>
+            </div>
+        </div>
+
+    </div> <script type="module" src="main.js"></script>
+</body>
+</html>
